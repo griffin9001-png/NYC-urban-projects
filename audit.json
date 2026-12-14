@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-23",
+  "generated": "2026-12-14",
   "sites": {
     "broadway-triangle": {
       "condition": "partly-built",
@@ -94,7 +94,7 @@
           "address": "330 WALLABOUT STREET",
           "land_use": "Mixed residential/commercial",
           "buildings": 1,
-          "building_area_sqft": 137834,
+          "building_area_sqft": 137839,
           "year_built": 2022,
           "owner": "HARRISON REALTY LLC",
           "lot_area_sqft": 20000,
@@ -927,7 +927,7 @@
         "address": "53-21 VERNON BOULEVARD",
         "land_use": "Industrial/manufacturing",
         "buildings": 1,
-        "building_area_sqft": 7279,
+        "building_area_sqft": 8275,
         "year_built": 1998,
         "owner": "SCHUMAN PROPERTIES INC",
         "lot_area_sqft": 6300,
